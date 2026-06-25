@@ -1,5 +1,19 @@
+# Virtual Environment
 venv/
+
+# Python
 __pycache__/
+*.pyc
+
+# Environment Variables
 .env
-.pyc
-.vscode/settings.json
+
+# VS Code
+.vscode/
+
+# AutoGen Cache
+.cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
